@@ -1,3 +1,5 @@
+![simulator.berlin](bs.webp)
+
 ```
 You wake up on the grass at Kottbusser Tor with 9.40 € and no job.
 The goal is to keep it that way.
